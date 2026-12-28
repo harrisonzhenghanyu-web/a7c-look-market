@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-28T16:00:56Z",
+  "updatedAt": "2026-12-28T16:02:19Z",
   "packs": [
     {
       "id": "star-clean-6",
@@ -602,6 +602,46 @@
       "sizeBytes": 38832,
       "sha256": "8a9a55725c660e9b6e5b5d4e0091a4e64f28bc559957857c5a8dd65f2d65630e",
       "downloadUrl": "https://raw.githubusercontent.com/harrisonzhenghanyu-web/a7c-look-market/main/packs/VSCO%E8%83%B6%E7%89%874.bin",
+      "coverBeforeUrl": "https://raw.githubusercontent.com/harrisonzhenghanyu-web/a7c-look-market/main/previews/before.jpg",
+      "coverAfterUrl": "https://raw.githubusercontent.com/harrisonzhenghanyu-web/a7c-look-market/main/previews/before.jpg",
+      "camera": [
+        "ILCE-7C"
+      ]
+    },
+    {
+      "id": "evan-vsco-05",
+      "name": "VSCO 胶片 05 · 扩展合集",
+      "fileName": "VSCO胶片5.bin",
+      "author": "Evan",
+      "version": "1.0.0",
+      "category": [
+        "胶片",
+        "VSCO"
+      ],
+      "description": "Evan 整理的 VSCO 胶片合集第 5 辑，包含 400H⁺¹, Portra 160⁺¹, Portra 400⁺¹, Portra 800⁺¹ +, Agfa Optima 100 II, Agfa Portrait XPS 160 等 18 款。",
+      "looks": [
+        "400H⁺¹",
+        "Portra 160⁺¹",
+        "Portra 400⁺¹",
+        "Portra 800⁺¹ +",
+        "Agfa Optima 100 II",
+        "Agfa Portrait XPS 160",
+        "Agfa RSX 50 II",
+        "Agfa RSX 200 II",
+        "Agfa Ultra 50",
+        "Agfa Ultra 100",
+        "Fuji 160S",
+        "Fuji Sensia 100",
+        "Kodak Ektar 25",
+        "Kodak Elite 50 II",
+        "Kodak Portra 100T",
+        "Fuji T64",
+        "Kodak Ektachrome 64T",
+        "Kodak Elite Chrome 160T"
+      ],
+      "sizeBytes": 38832,
+      "sha256": "36da944e1bec400a9a3f4472aeedb5ccd27e5b31542c93bf9155150153dd9c70",
+      "downloadUrl": "https://raw.githubusercontent.com/harrisonzhenghanyu-web/a7c-look-market/main/packs/VSCO%E8%83%B6%E7%89%875.bin",
       "coverBeforeUrl": "https://raw.githubusercontent.com/harrisonzhenghanyu-web/a7c-look-market/main/previews/before.jpg",
       "coverAfterUrl": "https://raw.githubusercontent.com/harrisonzhenghanyu-web/a7c-look-market/main/previews/before.jpg",
       "camera": [

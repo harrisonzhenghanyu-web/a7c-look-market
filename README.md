@@ -28,5 +28,6 @@ A7C Look Picker 静态滤镜包市场仓库（所有 `.bin` 均为严格校验�
 | VSCO 胶片 02 · 宝丽来与反转片 | `VSCO胶片2.bin` | Evan | 胶片 / VSCO / 宝丽来 | 18 | 37 KB |
 | VSCO 胶片 03 · 富士柯达反转片 | `VSCO胶片3.bin` | Evan | 胶片 / VSCO / 反转片 | 10 | 21 KB |
 | VSCO 胶片 04 · 民用与爱克发 | `VSCO胶片4.bin` | Evan | 胶片 / VSCO / 夜景 | 18 | 37 KB |
+| VSCO 胶片 05 · 扩展合集 | `VSCO胶片5.bin` | Evan | 胶片 / VSCO | 18 | 37 KB |
 
 > 所有滤镜包均标注原作者，仅供已获授权的交流学习与拍摄使用。
