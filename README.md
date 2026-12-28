@@ -11,6 +11,8 @@ A7C Look Picker 静态滤镜包市场仓库（所有 `.bin` 均为严格校验�
 
 | 滤镜包 | 文件名 | 作者 | 分类 | 数量 | 大小 |
 | :--- | :--- | :--- | :--- | :---: | :---: |
+| V6 腾龙 28-200 专属 | `v6-tamron28-200.bin` | 郑星星儿 | 镜头定制 / 胶片 / 旅拍 | 18 | 38 KB |
+| V6 蔡司 55mm 专属 | `V6-zeiss55.bin` | 郑星星儿 | 镜头定制 / 人像 / 街拍 | 18 | 38 KB |
 | 柯达胶片经典 | `kodak_film.bin` | Plady Chan | 胶片 / 人像 | 12 | 25 KB |
 | 柯达 Portra 400 精选 | `kodak_portra400.bin` | Plady Chan | 胶片 / 人像 / 日系 | 12 | 25 KB |
 | 富士 NC + CC 系列 | `fuji_nc_cc.bin` | Plady Chan | 富士 / 街拍 / 胶片 | 11 | 23 KB |

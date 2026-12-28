@@ -1,7 +1,89 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-28T11:56:35Z",
+  "updatedAt": "2026-12-28T12:38:38Z",
   "packs": [
+    {
+      "id": "v6-tamron-28-200",
+      "name": "V6 腾龙 28-200 专属",
+      "fileName": "v6-tamron28-200.bin",
+      "author": "郑星星儿",
+      "version": "6.0.0",
+      "category": [
+        "镜头定制",
+        "胶片",
+        "旅拍"
+      ],
+      "description": "为腾龙 28-200mm 镜头优化过的 18 款直出滤镜（满槽位）。",
+      "looks": [
+        "FL",
+        "FL2",
+        "FL3",
+        "IN",
+        "PT",
+        "Provia",
+        "Classic Chrome",
+        "Classic Neg.",
+        "Reala Ace",
+        "Nostalgic Neg.",
+        "Acros",
+        "GR Positive Film",
+        "GR Negative Film",
+        "Leica M9 Standard",
+        "Kodak Portra 400",
+        "Kodak Gold 200",
+        "Kodak 2383",
+        "CineStill 800T"
+      ],
+      "sizeBytes": 38832,
+      "sha256": "7700dafac33aa1735b255dc761be8e37ebea52d8cccd216992c95b8f506a8f80",
+      "downloadUrl": "https://raw.githubusercontent.com/harrisonzhenghanyu-web/a7c-look-market/main/packs/v6-tamron28-200.bin",
+      "coverBeforeUrl": "https://raw.githubusercontent.com/harrisonzhenghanyu-web/a7c-look-market/main/previews/before.jpg",
+      "coverAfterUrl": "https://raw.githubusercontent.com/harrisonzhenghanyu-web/a7c-look-market/main/previews/v6-tamron28-200.jpg",
+      "camera": [
+        "ILCE-7C"
+      ]
+    },
+    {
+      "id": "v6-zeiss-55",
+      "name": "V6 蔡司 55mm 专属",
+      "fileName": "V6-zeiss55.bin",
+      "author": "郑星星儿",
+      "version": "6.0.0",
+      "category": [
+        "镜头定制",
+        "人像",
+        "街拍"
+      ],
+      "description": "为蔡司 55mm F1.8 镜头优化过的 18 款直出滤镜（满槽位）。",
+      "looks": [
+        "FL",
+        "FL2",
+        "FL3",
+        "IN",
+        "PT",
+        "Provia",
+        "Classic Chrome",
+        "Classic Neg.",
+        "Reala Ace",
+        "Nostalgic Neg.",
+        "Acros",
+        "GR Positive Film",
+        "GR Negative Film",
+        "Leica M9 Standard",
+        "Kodak Portra 400",
+        "Kodak Gold 200",
+        "Kodak 2383",
+        "CineStill 800T"
+      ],
+      "sizeBytes": 38832,
+      "sha256": "32cafd41bc71a5085405c0b1d32bec52e837c589c9a603a410198381609f0d8f",
+      "downloadUrl": "https://raw.githubusercontent.com/harrisonzhenghanyu-web/a7c-look-market/main/packs/V6-zeiss55.bin",
+      "coverBeforeUrl": "https://raw.githubusercontent.com/harrisonzhenghanyu-web/a7c-look-market/main/previews/before.jpg",
+      "coverAfterUrl": "https://raw.githubusercontent.com/harrisonzhenghanyu-web/a7c-look-market/main/previews/V6-zeiss55.jpg",
+      "camera": [
+        "ILCE-7C"
+      ]
+    },
     {
       "id": "kodak-film-classic",
       "name": "柯达胶片经典",
