@@ -1,7 +1,36 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-28T14:44:27Z",
+  "updatedAt": "2026-12-28T15:54:54Z",
   "packs": [
+    {
+      "id": "star-clean-6",
+      "name": "星星净色集",
+      "fileName": "星星净色集-6款.bin",
+      "author": "郑星星儿",
+      "version": "2.0.0",
+      "category": [
+        "原创",
+        "人像",
+        "理光"
+      ],
+      "description": "郑星星儿原创首发 6 款直出滤镜（满一页）。采用纯解析矩阵与平滑曲线（零网格杂色），干净、温柔、带理光微反差质感。",
+      "looks": [
+        "白瓷",
+        "晴昼",
+        "初芽",
+        "海盐",
+        "麦光",
+        "疏云"
+      ],
+      "sizeBytes": 12960,
+      "sha256": "290f944dead5314c5fd489de5f226b29831b91e13ba83832562e9e098d6e66cf",
+      "downloadUrl": "https://raw.githubusercontent.com/harrisonzhenghanyu-web/a7c-look-market/main/packs/%E6%98%9F%E6%98%9F%E5%87%80%E8%89%B2%E9%9B%86-6%E6%AC%BE.bin",
+      "coverBeforeUrl": "https://raw.githubusercontent.com/harrisonzhenghanyu-web/a7c-look-market/main/previews/before.jpg",
+      "coverAfterUrl": "https://raw.githubusercontent.com/harrisonzhenghanyu-web/a7c-look-market/main/previews/before.jpg",
+      "camera": [
+        "ILCE-7C"
+      ]
+    },
     {
       "id": "v6-tamron-28-200",
       "name": "V6 腾龙 28-200 专属",
