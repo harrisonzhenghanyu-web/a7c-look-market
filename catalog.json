@@ -30,8 +30,8 @@
       "sizeBytes": 25896,
       "sha256": "a16c4da9fbb2a492646ffa3754de42e1176d461b42e617ce6ec1532078ccc49f",
       "downloadUrl": "https://raw.githubusercontent.com/harrisonzhenghanyu-web/a7c-look-market/main/packs/kodak_film.bin",
-      "coverBeforeUrl": "",
-      "coverAfterUrl": "",
+      "coverBeforeUrl": "https://raw.githubusercontent.com/harrisonzhenghanyu-web/a7c-look-market/main/previews/before.jpg",
+      "coverAfterUrl": "https://raw.githubusercontent.com/harrisonzhenghanyu-web/a7c-look-market/main/previews/kodak_film.jpg",
       "camera": [
         "ILCE-7C"
       ]
@@ -65,8 +65,8 @@
       "sizeBytes": 25896,
       "sha256": "34714f57c9ca42309fd0b41e7fe0c7f5f2d82183c100b803b6f1d4c4b05e6394",
       "downloadUrl": "https://raw.githubusercontent.com/harrisonzhenghanyu-web/a7c-look-market/main/packs/kodak_portra400.bin",
-      "coverBeforeUrl": "",
-      "coverAfterUrl": "",
+      "coverBeforeUrl": "https://raw.githubusercontent.com/harrisonzhenghanyu-web/a7c-look-market/main/previews/before.jpg",
+      "coverAfterUrl": "https://raw.githubusercontent.com/harrisonzhenghanyu-web/a7c-look-market/main/previews/kodak_portra400.jpg",
       "camera": [
         "ILCE-7C"
       ]
@@ -99,8 +99,8 @@
       "sizeBytes": 23740,
       "sha256": "6e0c45892d2f258ee7b13195030cd951f075aa0b2769aaedee15f671aa5bb0d8",
       "downloadUrl": "https://raw.githubusercontent.com/harrisonzhenghanyu-web/a7c-look-market/main/packs/fuji_nc_cc.bin",
-      "coverBeforeUrl": "",
-      "coverAfterUrl": "",
+      "coverBeforeUrl": "https://raw.githubusercontent.com/harrisonzhenghanyu-web/a7c-look-market/main/previews/before.jpg",
+      "coverAfterUrl": "https://raw.githubusercontent.com/harrisonzhenghanyu-web/a7c-look-market/main/previews/fuji_nc_cc.jpg",
       "camera": [
         "ILCE-7C"
       ]
@@ -137,8 +137,8 @@
       "sizeBytes": 32364,
       "sha256": "c1b707adcbb5ca1cea362b1a36646a4f84f47219e045631025995771ad6c7032",
       "downloadUrl": "https://raw.githubusercontent.com/harrisonzhenghanyu-web/a7c-look-market/main/packs/fuji_nn_ra.bin",
-      "coverBeforeUrl": "",
-      "coverAfterUrl": "",
+      "coverBeforeUrl": "https://raw.githubusercontent.com/harrisonzhenghanyu-web/a7c-look-market/main/previews/before.jpg",
+      "coverAfterUrl": "https://raw.githubusercontent.com/harrisonzhenghanyu-web/a7c-look-market/main/previews/fuji_nn_ra.jpg",
       "camera": [
         "ILCE-7C"
       ]
@@ -168,8 +168,8 @@
       "sizeBytes": 17272,
       "sha256": "6d73bab752ce56dae4c7f161f55490db38901d42d5d5a1a58d1b37b57a754cd7",
       "downloadUrl": "https://raw.githubusercontent.com/harrisonzhenghanyu-web/a7c-look-market/main/packs/sp3000_series.bin",
-      "coverBeforeUrl": "",
-      "coverAfterUrl": "",
+      "coverBeforeUrl": "https://raw.githubusercontent.com/harrisonzhenghanyu-web/a7c-look-market/main/previews/before.jpg",
+      "coverAfterUrl": "https://raw.githubusercontent.com/harrisonzhenghanyu-web/a7c-look-market/main/previews/sp3000_series.jpg",
       "camera": [
         "ILCE-7C"
       ]
@@ -198,8 +198,8 @@
       "sizeBytes": 17272,
       "sha256": "bc7fc642cd596c40a06f823086d8575a16c76f32c4a839552671298298c9bb41",
       "downloadUrl": "https://raw.githubusercontent.com/harrisonzhenghanyu-web/a7c-look-market/main/packs/ricoh_gr2.bin",
-      "coverBeforeUrl": "",
-      "coverAfterUrl": "",
+      "coverBeforeUrl": "https://raw.githubusercontent.com/harrisonzhenghanyu-web/a7c-look-market/main/previews/before.jpg",
+      "coverAfterUrl": "https://raw.githubusercontent.com/harrisonzhenghanyu-web/a7c-look-market/main/previews/ricoh_gr2.jpg",
       "camera": [
         "ILCE-7C"
       ]
@@ -230,8 +230,8 @@
       "sizeBytes": 19428,
       "sha256": "6c6b8735272c60d7cc77e565123aeeb91943e195c0724c632ef2afd7e2531f03",
       "downloadUrl": "https://raw.githubusercontent.com/harrisonzhenghanyu-web/a7c-look-market/main/packs/ricoh_gr3_gr4.bin",
-      "coverBeforeUrl": "",
-      "coverAfterUrl": "",
+      "coverBeforeUrl": "https://raw.githubusercontent.com/harrisonzhenghanyu-web/a7c-look-market/main/previews/before.jpg",
+      "coverAfterUrl": "https://raw.githubusercontent.com/harrisonzhenghanyu-web/a7c-look-market/main/previews/ricoh_gr3_gr4.jpg",
       "camera": [
         "ILCE-7C"
       ]
@@ -264,8 +264,8 @@
       "sizeBytes": 23740,
       "sha256": "2e4da2ffce2cb6990bef0d5a32e01e01f67941ee18709a4a8ccb3e33b35d69e7",
       "downloadUrl": "https://raw.githubusercontent.com/harrisonzhenghanyu-web/a7c-look-market/main/packs/cine_style.bin",
-      "coverBeforeUrl": "",
-      "coverAfterUrl": "",
+      "coverBeforeUrl": "https://raw.githubusercontent.com/harrisonzhenghanyu-web/a7c-look-market/main/previews/before.jpg",
+      "coverAfterUrl": "https://raw.githubusercontent.com/harrisonzhenghanyu-web/a7c-look-market/main/previews/cine_style.jpg",
       "camera": [
         "ILCE-7C"
       ]
@@ -301,8 +301,8 @@
       "sizeBytes": 30208,
       "sha256": "3630657de0fd431235c904198f9be18b2983477fb9d9213fa5197af2b25ed6d5",
       "downloadUrl": "https://raw.githubusercontent.com/harrisonzhenghanyu-web/a7c-look-market/main/packs/tone_retro.bin",
-      "coverBeforeUrl": "",
-      "coverAfterUrl": "",
+      "coverBeforeUrl": "https://raw.githubusercontent.com/harrisonzhenghanyu-web/a7c-look-market/main/previews/before.jpg",
+      "coverAfterUrl": "https://raw.githubusercontent.com/harrisonzhenghanyu-web/a7c-look-market/main/previews/tone_retro.jpg",
       "camera": [
         "ILCE-7C"
       ]
@@ -335,8 +335,8 @@
       "sizeBytes": 23740,
       "sha256": "5ffd7911ff36722b6237e463f3138902ecd2a2cff4ab61e2cb3962b8254de5ce",
       "downloadUrl": "https://raw.githubusercontent.com/harrisonzhenghanyu-web/a7c-look-market/main/packs/dude_photo.bin",
-      "coverBeforeUrl": "",
-      "coverAfterUrl": "",
+      "coverBeforeUrl": "https://raw.githubusercontent.com/harrisonzhenghanyu-web/a7c-look-market/main/previews/before.jpg",
+      "coverAfterUrl": "https://raw.githubusercontent.com/harrisonzhenghanyu-web/a7c-look-market/main/previews/dude_photo.jpg",
       "camera": [
         "ILCE-7C"
       ]
