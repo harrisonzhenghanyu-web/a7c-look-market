@@ -1,0 +1,345 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-28T11:56:35Z",
+  "packs": [
+    {
+      "id": "kodak-film-classic",
+      "name": "柯达胶片经典",
+      "fileName": "kodak_film.bin",
+      "author": "Plady Chan",
+      "version": "1.0.0",
+      "category": [
+        "胶片",
+        "人像"
+      ],
+      "description": "包含 Ektar 100、Kodak 5207、5219 与 ColorPlus 200 经典胶片预设，适合日常人像与阳光场景。",
+      "looks": [
+        "Ektar100",
+        "5207E",
+        "5207E Port",
+        "5207E Port V3",
+        "5207E V3",
+        "5207E D2",
+        "5207E2 D2",
+        "5219N",
+        "5219D",
+        "5219T V2_1",
+        "CP200SP Port",
+        "CP200SP"
+      ],
+      "sizeBytes": 25896,
+      "sha256": "a16c4da9fbb2a492646ffa3754de42e1176d461b42e617ce6ec1532078ccc49f",
+      "downloadUrl": "https://raw.githubusercontent.com/harrisonzhenghanyu-web/a7c-look-market/main/packs/kodak_film.bin",
+      "coverBeforeUrl": "",
+      "coverAfterUrl": "",
+      "camera": [
+        "ILCE-7C"
+      ]
+    },
+    {
+      "id": "kodak-portra-400",
+      "name": "柯达 Portra 400 精选",
+      "fileName": "kodak_portra400.bin",
+      "author": "Plady Chan",
+      "version": "1.0.0",
+      "category": [
+        "胶片",
+        "人像",
+        "日系"
+      ],
+      "description": "新版 Portra 400 暖调 X5、白透胶 Luna、日系 SP 与复古 HS 直出系列精选。",
+      "looks": [
+        "PT400HS V3",
+        "PT400SP V4",
+        "PT400L",
+        "PT400LD",
+        "PT400X5",
+        "PT400X5D",
+        "Portra400HS V2",
+        "Portra400SP V2",
+        "Portra400X5 V2",
+        "PT400SP V3",
+        "Portra400X5 D2",
+        "PT400L D2"
+      ],
+      "sizeBytes": 25896,
+      "sha256": "34714f57c9ca42309fd0b41e7fe0c7f5f2d82183c100b803b6f1d4c4b05e6394",
+      "downloadUrl": "https://raw.githubusercontent.com/harrisonzhenghanyu-web/a7c-look-market/main/packs/kodak_portra400.bin",
+      "coverBeforeUrl": "",
+      "coverAfterUrl": "",
+      "camera": [
+        "ILCE-7C"
+      ]
+    },
+    {
+      "id": "fuji-nc-cc",
+      "name": "富士 NC + CC 系列",
+      "fileName": "fuji_nc_cc.bin",
+      "author": "Plady Chan",
+      "version": "1.0.0",
+      "category": [
+        "富士",
+        "街拍",
+        "胶片"
+      ],
+      "description": "富士经典负片 Classic Neg（NC）与 Classic Chrome（CC）风格合集，色彩克制有质感。",
+      "looks": [
+        "CCV2-FX",
+        "CCV2",
+        "CCV2-Port",
+        "CC DR V4",
+        "CC V4",
+        "CNV2-LCN-FX",
+        "CNV2-LCN",
+        "CNV2-LCN-Port",
+        "NC FXN",
+        "NC Port V4",
+        "NC V4"
+      ],
+      "sizeBytes": 23740,
+      "sha256": "6e0c45892d2f258ee7b13195030cd951f075aa0b2769aaedee15f671aa5bb0d8",
+      "downloadUrl": "https://raw.githubusercontent.com/harrisonzhenghanyu-web/a7c-look-market/main/packs/fuji_nc_cc.bin",
+      "coverBeforeUrl": "",
+      "coverAfterUrl": "",
+      "camera": [
+        "ILCE-7C"
+      ]
+    },
+    {
+      "id": "fuji-nn-ra",
+      "name": "富士 NN + RA 系列",
+      "fileName": "fuji_nn_ra.bin",
+      "author": "Plady Chan",
+      "version": "1.0.0",
+      "category": [
+        "富士",
+        "人像",
+        "日系"
+      ],
+      "description": "富士 Nostalgic Neg（NN）与 Reala Ace（RA）风格合集，柔和肤色与通透层次。",
+      "looks": [
+        "NN FX V2",
+        "NN Port V2",
+        "NN V2",
+        "FXBlue",
+        "SKIN V3",
+        "NN",
+        "NN-Port",
+        "RA FX V2",
+        "RA Port V2",
+        "RA100 FX V2",
+        "RA100 Port V2",
+        "RA V2",
+        "RA100 V2",
+        "RA",
+        "RA100"
+      ],
+      "sizeBytes": 32364,
+      "sha256": "c1b707adcbb5ca1cea362b1a36646a4f84f47219e045631025995771ad6c7032",
+      "downloadUrl": "https://raw.githubusercontent.com/harrisonzhenghanyu-web/a7c-look-market/main/packs/fuji_nn_ra.bin",
+      "coverBeforeUrl": "",
+      "coverAfterUrl": "",
+      "camera": [
+        "ILCE-7C"
+      ]
+    },
+    {
+      "id": "sp3000-series",
+      "name": "柯达富士 SP3000 扫描",
+      "fileName": "sp3000_series.bin",
+      "author": "Plady Chan",
+      "version": "1.0.0",
+      "category": [
+        "胶片",
+        "日系",
+        "人像"
+      ],
+      "description": "模拟富士魔术手 SP3000 胶片扫描仪色彩风格，适合清透日常与旅拍。",
+      "looks": [
+        "C100SP",
+        "C100SP V1",
+        "C100SP V2_2",
+        "C200SP",
+        "SKIN V2",
+        "P400SP V2",
+        "UM400SP V2_1",
+        "G200SP V2"
+      ],
+      "sizeBytes": 17272,
+      "sha256": "6d73bab752ce56dae4c7f161f55490db38901d42d5d5a1a58d1b37b57a754cd7",
+      "downloadUrl": "https://raw.githubusercontent.com/harrisonzhenghanyu-web/a7c-look-market/main/packs/sp3000_series.bin",
+      "coverBeforeUrl": "",
+      "coverAfterUrl": "",
+      "camera": [
+        "ILCE-7C"
+      ]
+    },
+    {
+      "id": "ricoh-gr2",
+      "name": "理光 GR2 经典精选",
+      "fileName": "ricoh_gr2.bin",
+      "author": "Plady Chan",
+      "version": "1.0.0",
+      "category": [
+        "理光GR",
+        "街拍"
+      ],
+      "description": "理光 GR2 正片与白平衡偏移（理光绿/蓝/黄）精选直出版本。",
+      "looks": [
+        "GR2-P V3",
+        "GR2-P-DR V3",
+        "GR2-PB V3",
+        "GR2-PB-DR V3",
+        "GR2-PG V3",
+        "GR2-PG-DR V3",
+        "GR2-PY V3",
+        "GR2-PY-DR V3"
+      ],
+      "sizeBytes": 17272,
+      "sha256": "bc7fc642cd596c40a06f823086d8575a16c76f32c4a839552671298298c9bb41",
+      "downloadUrl": "https://raw.githubusercontent.com/harrisonzhenghanyu-web/a7c-look-market/main/packs/ricoh_gr2.bin",
+      "coverBeforeUrl": "",
+      "coverAfterUrl": "",
+      "camera": [
+        "ILCE-7C"
+      ]
+    },
+    {
+      "id": "ricoh-gr3-gr4",
+      "name": "理光 GR3 & GR4 套装",
+      "fileName": "ricoh_gr3_gr4.bin",
+      "author": "Plady Chan",
+      "version": "1.0.0",
+      "category": [
+        "理光GR",
+        "街拍",
+        "黑白"
+      ],
+      "description": "含 GR3 正负片 V4.1、黑白与森山大道高反差，以及 GR4 电影黄/绿直出 LUT。",
+      "looks": [
+        "GR3-N-V4_1",
+        "GR3-N-V4R",
+        "GR3-P-V4_1",
+        "GR3-BW",
+        "GR3-HiBW",
+        "GR3-N-V3",
+        "GR3-P-V3",
+        "GR4-CineG",
+        "GR4-CineY"
+      ],
+      "sizeBytes": 19428,
+      "sha256": "6c6b8735272c60d7cc77e565123aeeb91943e195c0724c632ef2afd7e2531f03",
+      "downloadUrl": "https://raw.githubusercontent.com/harrisonzhenghanyu-web/a7c-look-market/main/packs/ricoh_gr3_gr4.bin",
+      "coverBeforeUrl": "",
+      "coverAfterUrl": "",
+      "camera": [
+        "ILCE-7C"
+      ]
+    },
+    {
+      "id": "cine-portrait-style",
+      "name": "电影感 & 人像风格",
+      "fileName": "cine_style.bin",
+      "author": "Plady Chan",
+      "version": "1.0.0",
+      "category": [
+        "电影感",
+        "人像",
+        "森林"
+      ],
+      "description": "含奥本海默电影感、电影感双套、仿索尼 FL 胶片优化、森林系四种风格与干净冷白皮三套。",
+      "looks": [
+        "FL",
+        "MovusV2",
+        "Portry-Cold",
+        "Portry",
+        "Portry-Warm",
+        "Forrest01",
+        "Forrest02",
+        "Forrest03",
+        "Forrest04",
+        "MovusV6",
+        "PolusV2"
+      ],
+      "sizeBytes": 23740,
+      "sha256": "2e4da2ffce2cb6990bef0d5a32e01e01f67941ee18709a4a8ccb3e33b35d69e7",
+      "downloadUrl": "https://raw.githubusercontent.com/harrisonzhenghanyu-web/a7c-look-market/main/packs/cine_style.bin",
+      "coverBeforeUrl": "",
+      "coverAfterUrl": "",
+      "camera": [
+        "ILCE-7C"
+      ]
+    },
+    {
+      "id": "tone-and-retro",
+      "name": "影调 & 复古趣味",
+      "fileName": "tone_retro.bin",
+      "author": "Plady Chan",
+      "version": "1.0.0",
+      "category": [
+        "胶片",
+        "复古",
+        "街拍"
+      ],
+      "description": "含 Tone 影调系列、胶片感四套装、LOMO92、y2000 CCD 与宝丽来风格。",
+      "looks": [
+        "LOMO92 SK",
+        "LOMO92 V2",
+        "Tone01",
+        "Tone01-Portrait",
+        "Tone02",
+        "Tone03",
+        "Tone04",
+        "Tone05",
+        "Silver01",
+        "Silver02",
+        "Silver03",
+        "Silver04",
+        "y2000",
+        "Polaroid"
+      ],
+      "sizeBytes": 30208,
+      "sha256": "3630657de0fd431235c904198f9be18b2983477fb9d9213fa5197af2b25ed6d5",
+      "downloadUrl": "https://raw.githubusercontent.com/harrisonzhenghanyu-web/a7c-look-market/main/packs/tone_retro.bin",
+      "coverBeforeUrl": "",
+      "coverAfterUrl": "",
+      "camera": [
+        "ILCE-7C"
+      ]
+    },
+    {
+      "id": "dude-photo-pack",
+      "name": "毒德套装 · 照片精选",
+      "fileName": "dude_photo.bin",
+      "author": "Plady Chan",
+      "version": "1.0.0",
+      "category": [
+        "街拍",
+        "电影感",
+        "胶片"
+      ],
+      "description": "毒德套装照片直出 LUT 合集，适合人文街拍与质感风光。",
+      "looks": [
+        "M Smooth",
+        "M Tone",
+        "M Vivid",
+        "M BW B",
+        "M BW Y",
+        "M Smooth V2",
+        "M Tone V2",
+        "M Vivid V2",
+        "Q Classic",
+        "Q Contemporary",
+        "Q Eternal"
+      ],
+      "sizeBytes": 23740,
+      "sha256": "5ffd7911ff36722b6237e463f3138902ecd2a2cff4ab61e2cb3962b8254de5ce",
+      "downloadUrl": "https://raw.githubusercontent.com/harrisonzhenghanyu-web/a7c-look-market/main/packs/dude_photo.bin",
+      "coverBeforeUrl": "",
+      "coverAfterUrl": "",
+      "camera": [
+        "ILCE-7C"
+      ]
+    }
+  ]
+}
