@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-28T14:34:01Z",
+  "updatedAt": "2026-12-28T14:44:27Z",
   "packs": [
     {
       "id": "v6-tamron-28-200",
@@ -35,7 +35,7 @@
         "CineStill 800T"
       ],
       "sizeBytes": 38832,
-      "sha256": "7700dafac33aa1735b255dc761be8e37ebea52d8cccd216992c95b8f506a8f80",
+      "sha256": "60ec3f2bf8b0f429bc0ddf21e3f6911e8659fa9883ca610da0b105afe387dcb8",
       "downloadUrl": "https://raw.githubusercontent.com/harrisonzhenghanyu-web/a7c-look-market/main/packs/V6%E8%85%BE%E9%BE%9928-200%E4%B8%93%E5%B1%9E.bin",
       "coverBeforeUrl": "https://raw.githubusercontent.com/harrisonzhenghanyu-web/a7c-look-market/main/previews/before.jpg",
       "coverAfterUrl": "https://raw.githubusercontent.com/harrisonzhenghanyu-web/a7c-look-market/main/previews/v6-tamron28-200.jpg",
@@ -76,7 +76,7 @@
         "CineStill 800T"
       ],
       "sizeBytes": 38832,
-      "sha256": "32cafd41bc71a5085405c0b1d32bec52e837c589c9a603a410198381609f0d8f",
+      "sha256": "c4e7a16060787741d6c91a2706ed2ec6ffe4ced3ea5c7aec16cc8b18fefab72e",
       "downloadUrl": "https://raw.githubusercontent.com/harrisonzhenghanyu-web/a7c-look-market/main/packs/V6%E8%94%A1%E5%8F%B855mm%E4%B8%93%E5%B1%9E.bin",
       "coverBeforeUrl": "https://raw.githubusercontent.com/harrisonzhenghanyu-web/a7c-look-market/main/previews/before.jpg",
       "coverAfterUrl": "https://raw.githubusercontent.com/harrisonzhenghanyu-web/a7c-look-market/main/previews/V6-zeiss55.jpg",
@@ -88,7 +88,7 @@
       "id": "kodak-film-classic",
       "name": "柯达胶片经典",
       "fileName": "柯达胶片经典.bin",
-      "author": "Plady Chan",
+      "author": "郑星星儿",
       "version": "1.0.0",
       "category": [
         "胶片",
@@ -122,7 +122,7 @@
       "id": "kodak-portra-400",
       "name": "柯达 Portra 400 精选",
       "fileName": "柯达Portra400精选.bin",
-      "author": "Plady Chan",
+      "author": "郑星星儿",
       "version": "1.0.0",
       "category": [
         "胶片",
@@ -157,7 +157,7 @@
       "id": "fuji-nc-cc",
       "name": "富士 NC + CC 系列",
       "fileName": "富士NC+CC系列.bin",
-      "author": "Plady Chan",
+      "author": "郑星星儿",
       "version": "1.0.0",
       "category": [
         "富士",
@@ -191,7 +191,7 @@
       "id": "fuji-nn-ra",
       "name": "富士 NN + RA 系列",
       "fileName": "富士NN+RA系列.bin",
-      "author": "Plady Chan",
+      "author": "郑星星儿",
       "version": "1.0.0",
       "category": [
         "富士",
@@ -229,7 +229,7 @@
       "id": "sp3000-series",
       "name": "柯达富士 SP3000 扫描",
       "fileName": "柯达富士SP3000扫描.bin",
-      "author": "Plady Chan",
+      "author": "郑星星儿",
       "version": "1.0.0",
       "category": [
         "胶片",
@@ -248,7 +248,7 @@
         "G200SP V2"
       ],
       "sizeBytes": 17272,
-      "sha256": "6d73bab752ce56dae4c7f161f55490db38901d42d5d5a1a58d1b37b57a754cd7",
+      "sha256": "d3f3dcec995260efa659eee79eca7f79903d9196b1a73ceecca2be23fad12336",
       "downloadUrl": "https://raw.githubusercontent.com/harrisonzhenghanyu-web/a7c-look-market/main/packs/%E6%9F%AF%E8%BE%BE%E5%AF%8C%E5%A3%ABSP3000%E6%89%AB%E6%8F%8F.bin",
       "coverBeforeUrl": "https://raw.githubusercontent.com/harrisonzhenghanyu-web/a7c-look-market/main/previews/before.jpg",
       "coverAfterUrl": "https://raw.githubusercontent.com/harrisonzhenghanyu-web/a7c-look-market/main/previews/sp3000_series.jpg",
@@ -260,7 +260,7 @@
       "id": "ricoh-gr2",
       "name": "理光 GR2 经典精选",
       "fileName": "理光GR2经典精选.bin",
-      "author": "Plady Chan",
+      "author": "郑星星儿",
       "version": "1.0.0",
       "category": [
         "理光GR",
@@ -290,7 +290,7 @@
       "id": "ricoh-gr3-gr4",
       "name": "理光 GR3 & GR4 套装",
       "fileName": "理光GR3&GR4套装.bin",
-      "author": "Plady Chan",
+      "author": "郑星星儿",
       "version": "1.0.0",
       "category": [
         "理光GR",
@@ -322,7 +322,7 @@
       "id": "cine-portrait-style",
       "name": "电影感 & 人像风格",
       "fileName": "电影感&人像风格.bin",
-      "author": "Plady Chan",
+      "author": "郑星星儿",
       "version": "1.0.0",
       "category": [
         "电影感",
@@ -344,7 +344,7 @@
         "PolusV2"
       ],
       "sizeBytes": 23740,
-      "sha256": "2e4da2ffce2cb6990bef0d5a32e01e01f67941ee18709a4a8ccb3e33b35d69e7",
+      "sha256": "96386ff4d7190bd52c386fd2f8bb1fcfa009ee5161625d305e28de7cb1547223",
       "downloadUrl": "https://raw.githubusercontent.com/harrisonzhenghanyu-web/a7c-look-market/main/packs/%E7%94%B5%E5%BD%B1%E6%84%9F%26%E4%BA%BA%E5%83%8F%E9%A3%8E%E6%A0%BC.bin",
       "coverBeforeUrl": "https://raw.githubusercontent.com/harrisonzhenghanyu-web/a7c-look-market/main/previews/before.jpg",
       "coverAfterUrl": "https://raw.githubusercontent.com/harrisonzhenghanyu-web/a7c-look-market/main/previews/cine_style.jpg",
@@ -356,7 +356,7 @@
       "id": "tone-and-retro",
       "name": "影调 & 复古趣味",
       "fileName": "影调&复古趣味.bin",
-      "author": "Plady Chan",
+      "author": "郑星星儿",
       "version": "1.0.0",
       "category": [
         "胶片",
@@ -381,7 +381,7 @@
         "Polaroid"
       ],
       "sizeBytes": 30208,
-      "sha256": "3630657de0fd431235c904198f9be18b2983477fb9d9213fa5197af2b25ed6d5",
+      "sha256": "787e7ea84a441885651bf5e2469885d537c1350c6fb9e75f487e531c4b93f1ef",
       "downloadUrl": "https://raw.githubusercontent.com/harrisonzhenghanyu-web/a7c-look-market/main/packs/%E5%BD%B1%E8%B0%83%26%E5%A4%8D%E5%8F%A4%E8%B6%A3%E5%91%B3.bin",
       "coverBeforeUrl": "https://raw.githubusercontent.com/harrisonzhenghanyu-web/a7c-look-market/main/previews/before.jpg",
       "coverAfterUrl": "https://raw.githubusercontent.com/harrisonzhenghanyu-web/a7c-look-market/main/previews/tone_retro.jpg",
@@ -393,7 +393,7 @@
       "id": "dude-photo-pack",
       "name": "毒德套装 · 照片精选",
       "fileName": "毒德套装_照片精选.bin",
-      "author": "Plady Chan",
+      "author": "郑星星儿",
       "version": "1.0.0",
       "category": [
         "街拍",
