@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-28T15:54:54Z",
+  "updatedAt": "2026-12-28T16:00:56Z",
   "packs": [
     {
       "id": "star-clean-6",
@@ -448,6 +448,162 @@
       "downloadUrl": "https://raw.githubusercontent.com/harrisonzhenghanyu-web/a7c-look-market/main/packs/%E6%AF%92%E5%BE%B7%E5%A5%97%E8%A3%85_%E7%85%A7%E7%89%87%E7%B2%BE%E9%80%89.bin",
       "coverBeforeUrl": "https://raw.githubusercontent.com/harrisonzhenghanyu-web/a7c-look-market/main/previews/before.jpg",
       "coverAfterUrl": "https://raw.githubusercontent.com/harrisonzhenghanyu-web/a7c-look-market/main/previews/dude_photo.jpg",
+      "camera": [
+        "ILCE-7C"
+      ]
+    },
+    {
+      "id": "evan-vsco-01",
+      "name": "VSCO 胶片 01 · 经典负片与黑白",
+      "fileName": "VSCO胶片1.bin",
+      "author": "Evan",
+      "version": "1.0.0",
+      "category": [
+        "胶片",
+        "VSCO",
+        "黑白"
+      ],
+      "description": "Evan 整理的 VSCO 经典胶片合集第 1 辑，包含 Kodak Portra / TRI-X / T-MAX 与 Fuji 400H / Superia / Neopan（已平滑修复过高暗部底噪）。",
+      "looks": [
+        "Kodak Gold 100",
+        "Fuji 160C",
+        "Fuji 400H",
+        "Fuji 800Z",
+        "Ilford HP5",
+        "Kodak Portra 160",
+        "Kodak Portra 400",
+        "Kodak Portra 800",
+        "TRI-X⁻¹",
+        "Kodak T-MAX 3200",
+        "Kodak TRI-X 400",
+        "Fuji Neopan 1600",
+        "Fuji Superia 100",
+        "Fuji Superia 400",
+        "Fuji Superia 800",
+        "Fuji Superia 1600",
+        "Kodak Portra 160 NC",
+        "Kodak Portra 160 VC"
+      ],
+      "sizeBytes": 38832,
+      "sha256": "e84226bbf0f7d8bfc3326f57c7fd69fd27322b5c0ccd5b53c1bb7682680f66ba",
+      "downloadUrl": "https://raw.githubusercontent.com/harrisonzhenghanyu-web/a7c-look-market/main/packs/VSCO%E8%83%B6%E7%89%871.bin",
+      "coverBeforeUrl": "https://raw.githubusercontent.com/harrisonzhenghanyu-web/a7c-look-market/main/previews/before.jpg",
+      "coverAfterUrl": "https://raw.githubusercontent.com/harrisonzhenghanyu-web/a7c-look-market/main/previews/before.jpg",
+      "camera": [
+        "ILCE-7C"
+      ]
+    },
+    {
+      "id": "evan-vsco-02",
+      "name": "VSCO 胶片 02 · 宝丽来与反转片",
+      "fileName": "VSCO胶片2.bin",
+      "author": "Evan",
+      "version": "1.0.0",
+      "category": [
+        "胶片",
+        "VSCO",
+        "宝丽来"
+      ],
+      "description": "Evan 整理的 VSCO 胶片合集第 2 辑，包含 Portra 400 NC/VC/UC、Polaroid 690/669/Time-Zero 与 Fuji 反转片（已修复 Time-Zero 过灰暗部等问题）。",
+      "looks": [
+        "Kodak Portra 400 VC",
+        "Kodak Portra 400 NC",
+        "Kodak Portra 400 UC",
+        "Time-Zero Polaroid (Expired)",
+        "Polaroid 690 Warm",
+        "Polaroid 690",
+        "Fuji FP-100c Cool",
+        "Polaroid 690 Cold",
+        "Polaroid 669",
+        "Fuji Astia 100F HC",
+        "Fuji Astia 100F",
+        "Fuji Fortia SP",
+        "Fuji Provia 100F",
+        "Fuji Provia 400X",
+        "Fuji Velvia 50",
+        "Fuji Velvia 100",
+        "Kodak E100VS",
+        "Fuji Velvia 100F"
+      ],
+      "sizeBytes": 38832,
+      "sha256": "b6a0786ec3c8f7d7e1800c77acebbba39d91cfd28663254093ca0f335f88acbc",
+      "downloadUrl": "https://raw.githubusercontent.com/harrisonzhenghanyu-web/a7c-look-market/main/packs/VSCO%E8%83%B6%E7%89%872.bin",
+      "coverBeforeUrl": "https://raw.githubusercontent.com/harrisonzhenghanyu-web/a7c-look-market/main/previews/before.jpg",
+      "coverAfterUrl": "https://raw.githubusercontent.com/harrisonzhenghanyu-web/a7c-look-market/main/previews/before.jpg",
+      "camera": [
+        "ILCE-7C"
+      ]
+    },
+    {
+      "id": "evan-vsco-03",
+      "name": "VSCO 胶片 03 · 富士柯达反转片",
+      "fileName": "VSCO胶片3.bin",
+      "author": "Evan",
+      "version": "1.0.0",
+      "category": [
+        "胶片",
+        "VSCO",
+        "反转片"
+      ],
+      "description": "Evan 整理的 VSCO 胶片合集第 3 辑，专注 Fuji Astia / Provia / Velvia 与 Kodak E100G / E100VS / E200 正片风格。",
+      "looks": [
+        "Kodak E200",
+        "Fuji Astia 100F",
+        "Fuji Fortia SP",
+        "Fuji Provia 100F",
+        "Fuji Provia 400X",
+        "Fuji Velvia 50",
+        "Fuji Velvia 100",
+        "Fuji Velvia 100F",
+        "Kodak E100G",
+        "Kodak E100VS"
+      ],
+      "sizeBytes": 21584,
+      "sha256": "9d1a18490c8a0f040f337e3062bf3435b2f66f0be2cff6c6d8b232b3cc8f9382",
+      "downloadUrl": "https://raw.githubusercontent.com/harrisonzhenghanyu-web/a7c-look-market/main/packs/VSCO%E8%83%B6%E7%89%873.bin",
+      "coverBeforeUrl": "https://raw.githubusercontent.com/harrisonzhenghanyu-web/a7c-look-market/main/previews/before.jpg",
+      "coverAfterUrl": "https://raw.githubusercontent.com/harrisonzhenghanyu-web/a7c-look-market/main/previews/before.jpg",
+      "camera": [
+        "ILCE-7C"
+      ]
+    },
+    {
+      "id": "evan-vsco-04",
+      "name": "VSCO 胶片 04 · 民用与爱克发",
+      "fileName": "VSCO胶片4.bin",
+      "author": "Evan",
+      "version": "1.0.0",
+      "category": [
+        "胶片",
+        "VSCO",
+        "夜景"
+      ],
+      "description": "Evan 整理的 VSCO 胶片合集第 4 辑，包含 Agfa Vista、Kodak Gold / UltraMax / Ektar 及夜景灯光版本（已平滑修复平底暗部）。",
+      "looks": [
+        "Fuji FP-100c",
+        "Polaroid 669",
+        "Polaroid 690",
+        "Agfa Vista 100",
+        "Agfa Vista 400",
+        "Agfa Vista 800",
+        "Kodak Ektar 100",
+        "Kodak Gold 100",
+        "Kodak Gold 200",
+        "Kodak Max 800",
+        "Kodak UltraMax 400",
+        "Kodak UltraMax 800",
+        "Agfa Vista 400 Night/Tungsten",
+        "Agfa Vista 800 Night/Tungsten",
+        "Kodak Max 800 Night/Tungsten",
+        "Kodak UltraMax 400 Night/Tungsten",
+        "Kodak UltraMax 800 Night/Tungsten",
+        "E100VS XP"
+      ],
+      "sizeBytes": 38832,
+      "sha256": "8a9a55725c660e9b6e5b5d4e0091a4e64f28bc559957857c5a8dd65f2d65630e",
+      "downloadUrl": "https://raw.githubusercontent.com/harrisonzhenghanyu-web/a7c-look-market/main/packs/VSCO%E8%83%B6%E7%89%874.bin",
+      "coverBeforeUrl": "https://raw.githubusercontent.com/harrisonzhenghanyu-web/a7c-look-market/main/previews/before.jpg",
+      "coverAfterUrl": "https://raw.githubusercontent.com/harrisonzhenghanyu-web/a7c-look-market/main/previews/before.jpg",
       "camera": [
         "ILCE-7C"
       ]
