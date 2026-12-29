@@ -1,7 +1,36 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-28T16:02:19Z",
+  "updatedAt": "2026-12-29T15:03:56Z",
   "packs": [
+    {
+      "id": "jeju-winter-6",
+      "name": "济州冬旅",
+      "fileName": "济州冬旅-6款.bin",
+      "author": "郑星星儿",
+      "version": "1.0.0",
+      "category": [
+        "原创",
+        "旅拍",
+        "雪景"
+      ],
+      "description": "郑星星儿原创济州岛冬季旅拍 6 款（阴天 / 晴天 / 汉拿山雪景）。纯解析矩阵与平滑曲线（零网格杂色），通透、浓郁、冷暖层次干净。",
+      "looks": [
+        "雾岛",
+        "阴海",
+        "橘屿",
+        "晴潮",
+        "汉拿",
+        "雪晴"
+      ],
+      "sizeBytes": 12960,
+      "sha256": "4cd34788d57ff713072be934442ef9c9f949f47aacb7e77a70d594b307e7093e",
+      "downloadUrl": "https://raw.githubusercontent.com/harrisonzhenghanyu-web/a7c-look-market/main/packs/%E6%B5%8E%E5%B7%9E%E5%86%AC%E6%97%85-6%E6%AC%BE.bin",
+      "coverBeforeUrl": "https://raw.githubusercontent.com/harrisonzhenghanyu-web/a7c-look-market/main/previews/before.jpg",
+      "coverAfterUrl": "https://raw.githubusercontent.com/harrisonzhenghanyu-web/a7c-look-market/main/previews/jeju_winter.jpg",
+      "camera": [
+        "ILCE-7C"
+      ]
+    },
     {
       "id": "star-clean-6",
       "name": "星星净色集",
